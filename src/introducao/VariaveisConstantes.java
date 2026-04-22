@@ -6,7 +6,7 @@ public class VariaveisConstantes {
 		
 		//variaveis
 		
-		int idade = 25;
+		int idade = 27;
 		String nome = "Johana";
 		float graus = 20.0f; 	// float - ponto flutuante
 		boolean resposta;		// boolean - logico true/false
