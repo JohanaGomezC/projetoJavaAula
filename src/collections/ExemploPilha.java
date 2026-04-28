@@ -24,9 +24,10 @@ public class ExemploPilha {
         System.out.println("\nElementos da Pilha (topo → base):");
         contador = pilha.size();
         
-        for (String prato : pilha) {
+        for (String prato : pilha) { 
+        	// e outro jeito de ussar o for, e outro jeito de iterar uma collection, mais sempre priorice o uso de Iterator
         	System.out.printf("[%d] %s%n", contador, prato);
-        	contador --;
+        	contador --; //decremento de 1 a cada iteração
         }
        
         // Remove o elemento do topo da pilha
